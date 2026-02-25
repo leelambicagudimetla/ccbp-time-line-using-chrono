@@ -1,0 +1,13 @@
+/* Write your CSS here */
+.title-duration-card {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.course-title {
+  text-align: left;
+}
+.image {
+  height: 80%;
+  width:100%;
+}

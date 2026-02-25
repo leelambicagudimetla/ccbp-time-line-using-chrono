@@ -1,0 +1,9 @@
+/* Write your CSS here */
+.timelineview-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.journey {
+  text-align: center;
+}
